@@ -36,6 +36,20 @@ jobs:
           docker info
       - name: Runing the commands
         run:
-          echo "hello word"
+          echo "ls -la"
+          echo "pwd"
+      - name: Check Python Version
+        run: |
+          python3 --version
+          pip3 --version
 
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify Python Installation
+        run: |
+          python --version
+          pip --version
       
