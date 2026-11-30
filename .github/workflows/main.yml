@@ -35,10 +35,10 @@ jobs:
           echo "===== Docker Information ====="
           docker info
       - name: Runing the commands
-        run:
-          echo ls -la
-          echo "---------------"
-          echo pwd
+        run: |
+          pwd
+          ls -la
+       
       - name: Check Python Version
         run: |
           python3 --version
