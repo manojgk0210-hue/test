@@ -1,0 +1,36 @@
+name: Check Installed Tools
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  check-tools:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Check Installed Tools
+        run: |
+          echo "===== Operating System ====="
+          uname -a
+
+          echo "===== Java Version ====="
+          java -version
+
+          echo "===== Maven Version ====="
+          mvn -version
+
+          echo "===== Git Version ====="
+          git --version
+
+          echo "===== Docker Version ====="
+          docker --version
+
+          echo "===== Docker Information ====="
+          docker info
