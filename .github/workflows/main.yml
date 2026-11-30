@@ -34,3 +34,8 @@ jobs:
 
           echo "===== Docker Information ====="
           docker info
+      - name: Runing the commands
+        run:
+          echo "hello word"
+
+      
