@@ -36,8 +36,9 @@ jobs:
           docker info
       - name: Runing the commands
         run:
-          echo "ls -la"
-          echo "pwd"
+          echo ls -la
+          echo "---------------"
+          echo pwd
       - name: Check Python Version
         run: |
           python3 --version
