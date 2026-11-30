@@ -45,7 +45,7 @@ jobs:
           pip3 --version
           
       - name: Runing phton app.py file
-        run: python run app.py
+        run: python app.py
 
       - name: Install Python
         uses: actions/setup-python@v5
